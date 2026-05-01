@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Dashboard</title>
+</head>
+<body>
+<h2>Attendance Dashboard</h2>
+
+<table border="1">
+<tr>
+    <th>Name</th>
+    <th>Date</th>
+    <th>Entry</th>
+    <th>Exit</th>
+    <th>Profile</th>
+</tr>
+
+{% for row in data %}
+<tr>
+    <td>{{ row.name }}</td>
+    <td>{{ row.date }}</td>
+    <td>{{ row.entry_time }}</td>
+    <td>{{ row.exit_time }}</td>
+    <td><a href="/profile/{{ row.name }}">View</a></td>
+</tr>
+{% endfor %}
+</table>
+
+</body>
+</html>
